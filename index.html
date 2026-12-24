@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A task dashboard demonstrating browser storage and state persistence." />
+    <title>FocusBoard | State Persistence</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="FocusBoard home"><span class="brand-mark">F</span> FocusBoard</a>
+        <span class="save-status" id="saveStatus" role="status" aria-live="polite">Your changes are saved</span>
+      </header>
+
+      <main class="container">
+        <section class="hero">
+          <div>
+            <p class="eyebrow">DAY 4 · TASK 1</p>
+            <h1>Pick up right where<br />you left off.</h1>
+            <p class="hero-copy">Your filters, bookmarks and notes stay with you when you return.</p>
+          </div>
+          <div class="hero-art" aria-hidden="true"><span>✓</span><i></i><b></b></div>
+        </section>
+
+        <section class="toolbar" aria-label="Task controls">
+          <div class="search-wrap">
+            <label for="searchInput">Search tasks</label>
+            <input id="searchInput" type="search" placeholder="Try “design”..." maxlength="60" />
+          </div>
+          <div class="filter-wrap">
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+              <option value="all">All categories</option>
+              <option value="Design">Design</option>
+              <option value="Development">Development</option>
+              <option value="Planning">Planning</option>
+            </select>
+          </div>
+          <label class="check-filter"><input id="savedOnly" type="checkbox" /> Bookmarked only</label>
+        </section>
+
+        <div class="section-heading">
+          <div><p class="eyebrow">YOUR WORKSPACE</p><h2>My tasks <span id="taskCount">0</span></h2></div>
+          <button class="text-button" id="resetButton" type="button">Reset saved state</button>
+        </div>
+
+        <section class="task-grid" id="taskList" aria-live="polite"></section>
+
+        <section class="notes-panel">
+          <div>
+            <p class="eyebrow">SESSION NOTE</p>
+            <h2>Quick thought</h2>
+            <p>This draft is kept for this browser tab session only.</p>
+          </div>
+          <div class="note-field">
+            <label for="noteInput">Your note</label>
+            <textarea id="noteInput" rows="3" maxlength="240" placeholder="Write a thought to come back to..."></textarea>
+            <small><span id="noteCount">0</span>/240 characters · Stored in sessionStorage</small>
+          </div>
+        </section>
+        <p class="footer-note">Made with care · Your data stays in this browser.</p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

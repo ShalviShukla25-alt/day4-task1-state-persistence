@@ -1,0 +1,17 @@
+{
+  "name": "day4-task1-state-persistence",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8",
+    "jsdom": "^25.0.1"
+  }
+}
